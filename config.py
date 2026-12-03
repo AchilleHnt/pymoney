@@ -1,0 +1,7 @@
+"""Config de Base de PyMoney."""
+
+MONTANT_MIN    = 100
+SOLDE_MAX      = 2000000
+PLAFOND_JOUR   = 1000000
+TAUX_TRANSFERT = 1   # en %
+GRILLE_RETRAIT = [(5000, 50), (20000, 150), (100000, 400), (500000, 1000)]
